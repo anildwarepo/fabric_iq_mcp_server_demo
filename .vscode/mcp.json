@@ -1,0 +1,16 @@
+{
+	"servers": {
+		"Fabric WWImportersSemanticModelFullDataAgent MCP server": {
+			"type": "http",
+			"url": "https://api.fabric.microsoft.com/v1/mcp/workspaces/b1a1dad3-61f0-4438-be14-1651717fcaf7/dataagents/0f1f59d2-4e4c-411a-aee0-2bbc790e7623/agent",
+			"headers": {
+				"Content-Type": "application/json"
+			}
+		},
+		"fabric-mcp-server": {
+			"url": "https://api.fabric.microsoft.com/v1/mcp/workspaces/b1a1dad3-61f0-4438-be14-1651717fcaf7/dataagents/0f1f59d2-4e4c-411a-aee0-2bbc790e7623/agent",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

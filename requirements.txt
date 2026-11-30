@@ -1,0 +1,5 @@
+openai==1.70.0
+synapseml==1.1.0
+pandas 
+tqdm
+msal
